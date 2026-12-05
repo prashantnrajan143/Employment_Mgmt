@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Employment_Mgmt": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
