@@ -4,6 +4,7 @@ using System.Globalization;
 using Microsoft.Data.Sqlite;
 
 // SQLite Database Connection
+//ok
 string connectionString = "Data Source=employees.db";
 
 // Create Database and Employees Table
