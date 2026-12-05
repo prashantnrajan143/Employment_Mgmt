@@ -3,7 +3,7 @@ using System;
 using System.Globalization;
 using Microsoft.Data.Sqlite;
 
-// SQLite Database Connection
+// SQLite Database Connection // est again
 //ok ok k
 string connectionString = "Data Source=employees.db";
 
